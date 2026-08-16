@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(129, 18, 169);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    height: 90vh;
+    width: 90vw;
+    background-color: #a3537e ;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+main .hero h1{
+   padding-bottom: 15px;
+   padding-top: 10px;
+   color: white;
+}
+.imagebox{
+   height: 80vh; 
+   width: 100%;
+   border: red;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 40px;
+}
+#Image1{
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+#Image2{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.thumnail{
+height: 200px;
+ width: 200px;  
+ background: #ffffff; 
+}
+#Image3{
+    height: 200px;
+    width: 200px;
+    padding: 10px;
+    object-fit: cover;
+}
